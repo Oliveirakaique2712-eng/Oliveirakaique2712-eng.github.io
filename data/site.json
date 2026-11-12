@@ -1,0 +1,35 @@
+{
+  "nome": "RK Country Shop",
+  "cnpj": "67.069.329/0001-80",
+  "razaoSocial": null,
+  "endereco": null,
+  "email": null,
+  "instagram": null,
+  "siteUrl": "",
+  "atendentes": [
+    { "id": "principal", "rotulo": "Atendimento principal", "telefone": "5516993367909", "exibicao": "(16) 99336-7909" },
+    { "id": "segundo", "rotulo": "Segundo atendimento", "telefone": "5516993932642", "exibicao": "(16) 99393-2642" }
+  ],
+  "atacado": {
+    "inclusivo": false,
+    "observacao": "inclusivo=false: o atacado vale quando a quantidade da categoria é MAIOR que o mínimo ('acima de'). Troque para true se o mínimo já conta (a partir de)."
+  },
+  "categorias": [
+    {
+      "id": "botinas", "nome": "Botinas", "atacadoMin": 15, "unidade": "pares",
+      "intro": "Botina country em couro legítimo, na cor marrom."
+    },
+    {
+      "id": "cintos", "nome": "Cintos", "atacadoMin": 100, "unidade": "peças",
+      "intro": "Cintos em diferentes modelos: Muladeiro, Social Dupla-Face 2 em 1 e Feminino Fino."
+    },
+    {
+      "id": "moletons", "nome": "Moletons", "atacadoMin": 15, "unidade": "peças",
+      "intro": "Moletom Canguru, moletom Careca e calça de moletom, em cinco cores."
+    },
+    {
+      "id": "bolsas", "nome": "Bolsas", "atacadoMin": 20, "unidade": "peças",
+      "intro": "Bolsa feminina regulável, em quatro cores."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+const { chromium } = require('/opt/npm-tools/node_modules/playwright');
+(async () => {
+  const b = await chromium.launch();
+  const mk = async (vp, mobile) => { const c = await b.newContext({ viewport: vp, isMobile: mobile, hasTouch: mobile, deviceScaleFactor: 1 }); await c.route('**/*', r => r.request().url().startsWith('http://localhost') ? r.continue() : r.abort()); return c; };
+  const m = await mk({ width: 390, height: 844 }, true);
+  let p = await m.newPage();
+  await p.goto('http://localhost:8765/index.html'); await p.screenshot({ path: '/tmp/m_home.png', fullPage: true });
+  await p.goto('http://localhost:8765/produtos/cinto-muladeiro.html'); await p.screenshot({ path: '/tmp/m_prod.png', fullPage: true });
+  await p.goto('http://localhost:8765/catalogo.html'); await p.screenshot({ path: '/tmp/m_cat.png', fullPage: true });
+  await p.goto('http://localhost:8765/produtos/cinto-muladeiro.html');
+  await p.check('input[name="cor"][value="Preto"]', { force: true }); await p.fill('#tam', '110'); await p.click('[data-add]');
+  await p.goto('http://localhost:8765/produtos/moletom-canguru.html'); await p.check('input[name="cor"][value="Cinza"]', { force: true }); await p.fill('#qtd', '3'); await p.click('[data-add]');
+  await p.goto('http://localhost:8765/carrinho.html'); await p.click('[data-review]'); await p.waitForTimeout(500);
+  await p.screenshot({ path: '/tmp/m_cart.png', fullPage: true });
+  await p.goto('http://localhost:8765/index.html'); await p.click('.menu-toggle'); await p.waitForTimeout(400); await p.screenshot({ path: '/tmp/m_menu.png' });
+  const d = await mk({ width: 1280, height: 900 }, false);
+  p = await d.newPage();
+  await p.goto('http://localhost:8765/index.html'); await p.screenshot({ path: '/tmp/d_home.png', fullPage: true });
+  await p.goto('http://localhost:8765/produtos/botina-couro.html'); await p.screenshot({ path: '/tmp/d_prod.png', fullPage: true });
+  await b.close();
+})();
