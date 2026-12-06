@@ -1,0 +1,29 @@
+{
+  "nome": "Grupo VIP",
+  "etiqueta": "Comunidade exclusiva · RK Accessory",
+  "atendente": "principal",
+  "linkAcesso": null,
+  "mensagemWhatsapp": "Olá! Vim pelo site do RK Group e quero saber como participar do Grupo VIP.",
+  "hero": {
+    "titulo": "Grupo VIP RK Accessory",
+    "texto": "Uma comunidade exclusiva da RK Accessory. Saiba como participar.",
+    "cta": "Quero participar do Grupo VIP"
+  },
+  "apresentacao": {
+    "titulo": "Uma comunidade exclusiva",
+    "paragrafos": [
+      "O Grupo VIP é a comunidade exclusiva da RK Accessory."
+    ]
+  },
+  "beneficios": [],
+  "oQueEncontrara": [],
+  "exclusividade": {
+    "titulo": "Exclusividade",
+    "texto": "O acesso ao Grupo VIP é feito por meio da equipe da RK Accessory."
+  },
+  "ctaFinal": {
+    "titulo": "Quer entrar no Grupo VIP?",
+    "texto": "Fale com a equipe e saiba como participar.",
+    "botao": "Quero participar"
+  }
+}

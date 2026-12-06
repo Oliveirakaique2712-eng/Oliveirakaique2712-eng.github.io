@@ -1,0 +1,51 @@
+/* RK GROUP — central de acesso (estilo "link na bio" premium) e páginas institucionais. */
+
+.hub { padding-block: var(--s7) var(--section); }
+.hub-wrap { max-width: 880px; margin-inline: auto; }
+.hub-head {
+  position: relative; overflow: hidden; text-align: center;
+  padding: var(--s8) var(--s5) var(--s7); margin-bottom: var(--s4);
+  border: 1px solid var(--line-2); border-radius: 20px;
+  background: radial-gradient(520px 240px at 50% 0%, rgba(22, 117, 185, .38), transparent 72%), #03060e;
+}
+.hub-head::after { content: ""; position: absolute; left: 12%; right: 12%; bottom: 0; height: 1px; background: linear-gradient(90deg, transparent, var(--sky), transparent); opacity: .7; }
+.hub-logo { display: grid; place-items: center; margin: 0 auto var(--s5); }
+.hub-logo img { height: 72px; width: auto; }
+.hub-logo .rk-mark { width: 72px; height: 72px; border-radius: 18px; font-size: 1.6rem; }
+.hub-head h1 { font-size: clamp(2rem, 1.4rem + 3vw, 3rem); letter-spacing: .06em; }
+.hub-sub { margin: var(--s3) 0 0; font-size: .85rem; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: var(--sky); }
+.hub-call { margin: var(--s2) 0 0; color: var(--muted); font-size: .95rem; }
+
+.hub-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s4); }
+.hub-card {
+  position: relative; display: flex; flex-direction: column; gap: var(--s2); min-height: 188px;
+  padding: var(--s5); text-decoration: none;
+  border: 1px solid var(--line); border-radius: var(--radius);
+  background: linear-gradient(180deg, var(--surface), #0c1622);
+  transition: border-color .2s, box-shadow .2s, transform .2s;
+}
+.hub-card:hover { border-color: var(--sky); box-shadow: var(--glow); transform: translateY(-3px); }
+.hub-ico { display: grid; place-items: center; width: 44px; height: 44px; margin-bottom: var(--s3); border-radius: 12px; background: rgba(22, 117, 185, .2); border: 1px solid var(--line-2); color: var(--sky); }
+.hub-ico svg { width: 22px; height: 22px; }
+.hub-card h2 { font-size: 1.2rem; letter-spacing: .04em; }
+.hub-card p { margin: 0; color: var(--muted); font-size: .95rem; }
+.hub-tag { align-self: flex-start; justify-self: start; margin-top: auto; padding: 3px 12px; border-radius: 999px; background: rgba(105, 185, 237, .1); border: 1px solid var(--line-2); font-size: .74rem; font-weight: 600; color: var(--sky); }
+.hub-go { position: absolute; top: var(--s5); right: var(--s5); width: 20px; height: 20px; color: var(--sky); opacity: .8; }
+.hub-card.wide { grid-column: 1 / -1; flex-direction: row; align-items: center; gap: var(--s4); min-height: 0; padding-block: var(--s4); }
+.hub-card.wide .hub-ico { margin: 0; flex: none; }
+.hub-card.wide .hub-text { flex: 1; }
+.hub-card.wide .hub-go { position: static; flex: none; }
+
+.hub-about { margin-top: var(--s7); padding: var(--s5) var(--s2) 0; text-align: center; color: var(--muted); }
+.hub-about p { max-width: 58ch; margin-inline: auto; }
+
+@media (max-width: 640px) {
+  .hub { padding-top: var(--s5); }
+  .hub-head { padding: var(--s7) var(--s4) var(--s6); }
+  .hub-grid { grid-template-columns: 1fr; }
+  .hub-card { min-height: 0; padding: var(--s4); }
+  .hub-card:not(.wide) { display: grid; grid-template-columns: 44px 1fr; column-gap: var(--s4); align-items: start; }
+  .hub-card:not(.wide) .hub-ico { grid-row: 1 / span 3; margin: 0; }
+  .hub-card:not(.wide) .hub-tag { margin-top: var(--s2); }
+  .hub-go { top: var(--s4); right: var(--s4); }
+}

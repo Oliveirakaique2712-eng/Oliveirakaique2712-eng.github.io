@@ -1,0 +1,70 @@
+{
+  "nome": "RK GROUP",
+  "subtitulo": "Central de negócios",
+  "chamada": "Escolha sua experiência",
+  "apresentacao": "O RK Group reúne as operações RK Drop, RK Country e RK Accessory em um só lugar. Escolha a área que você procura.",
+  "siteUrl": "",
+  "cnpj": null,
+  "razaoSocial": null,
+  "endereco": null,
+  "email": null,
+  "instagram": null,
+  "atendentes": [
+    {
+      "id": "principal",
+      "rotulo": "Atendimento principal",
+      "telefone": "5516993367909",
+      "exibicao": "(16) 99336-7909"
+    },
+    {
+      "id": "segundo",
+      "rotulo": "Segundo atendimento",
+      "telefone": "5516993932642",
+      "exibicao": "(16) 99393-2642"
+    }
+  ],
+  "areas": [
+    {
+      "id": "rk-drop",
+      "nome": "RK DROP",
+      "descricao": "Atacado e dropshipping",
+      "tag": "Loja comercial",
+      "pasta": "rk-drop",
+      "icone": "cube"
+    },
+    {
+      "id": "rk-country",
+      "nome": "RK COUNTRY",
+      "descricao": "Moda country",
+      "tag": "Loja country",
+      "pasta": "rk-country",
+      "icone": "star"
+    },
+    {
+      "id": "rk-accessory",
+      "nome": "RK ACCESSORY",
+      "descricao": "Mentoria e assessoria",
+      "tag": "Área exclusiva",
+      "pasta": "rk-accessory",
+      "icone": "cap"
+    },
+    {
+      "id": "grupo-vip",
+      "nome": "GRUPO VIP",
+      "descricao": "Comunidade exclusiva",
+      "tag": "Área exclusiva",
+      "pasta": "grupo-vip",
+      "icone": "users"
+    },
+    {
+      "id": "metodo-rk",
+      "nome": "MÉTODO RK",
+      "descricao": "Conheça o método e sua proposta.",
+      "tag": null,
+      "pasta": "metodo-rk",
+      "icone": "target",
+      "largura": "total"
+    }
+  ],
+  "logoIncluiNome": false
+}

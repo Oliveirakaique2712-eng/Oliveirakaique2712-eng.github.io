@@ -1,0 +1,22 @@
+{
+  "nome": "Método RK",
+  "etiqueta": "Conheça o método",
+  "atendente": "principal",
+  "mensagemWhatsapp": "Olá! Vim pelo site do RK Group e quero conhecer o Método RK.",
+  "hero": {
+    "titulo": "Método RK",
+    "texto": "Conheça o método e a sua proposta.",
+    "cta": "Quero conhecer o Método RK"
+  },
+  "introducao": null,
+  "conceito": null,
+  "etapas": [],
+  "diferenciais": [],
+  "beneficios": [],
+  "materiais": [],
+  "ctaFinal": {
+    "titulo": "Quer conhecer o Método RK?",
+    "texto": "Fale com a equipe pelo WhatsApp e receba as informações.",
+    "botao": "Conhecer o método"
+  }
+}

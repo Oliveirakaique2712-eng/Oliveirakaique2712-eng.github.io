@@ -1,0 +1,133 @@
+/* RK GROUP — base: tokens, reset, tipografia, layout, botões e formulários.
+   O site é SEMPRE escuro (color-scheme: dark), independente da preferência do aparelho. */
+
+:root {
+  color-scheme: dark;
+
+  /* paleta oficial */
+  --bg: #050914;
+  --bg-2: #080b10;
+  --surface: #101d2b;
+  --navy: #123d60;
+  --blue: #1675b9;
+  --sky: #69b9ed;
+  --white: #ffffff;
+
+  /* derivados (tons da própria paleta) */
+  --surface-2: #0b1420;
+  --muted: #a9bace;            /* texto secundário, contraste AA sobre todas as superfícies */
+  --faint: #7f93a8;
+  --line: rgba(105, 185, 237, .16);
+  --line-2: rgba(105, 185, 237, .34);
+  --blue-hover: #125f96;
+  --success: #18794b;
+  --success-hover: #136140;
+  --danger: #ff8d7a;
+
+  /* espaçamento (escala de 4px) */
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 32px; --s7: 48px; --s8: 64px; --s9: 96px;
+  --section: clamp(48px, 7vw, 88px);
+  --gutter: clamp(16px, 4vw, 32px);
+
+  --radius: 16px;
+  --radius-sm: 10px;
+  --shadow: 0 12px 40px rgba(0, 0, 0, .45);
+  --glow: 0 0 0 1px rgba(105, 185, 237, .22), 0 14px 44px rgba(22, 117, 185, .2);
+
+  --font-head: 'Sora', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: 92px; background: var(--bg); }   /* o cabeçalho fixo nunca cobre o campo focado */
+html.nav-open { overflow: hidden; }
+body {
+  margin: 0; min-height: 100vh;
+  font-family: var(--font-body); font-size: 1rem; line-height: 1.65;
+  color: var(--white); background: var(--bg);
+  background-image: radial-gradient(900px 420px at 50% -140px, rgba(22, 117, 185, .22), transparent 70%);
+  background-repeat: no-repeat;
+  overflow-x: clip;                  /* 'clip' não cria contêiner de rolagem: o cabeçalho fixo continua funcionando */
+  -webkit-tap-highlight-color: transparent;
+  text-rendering: optimizeLegibility;
+}
+[hidden] { display: none !important; }
+[id] { scroll-margin-top: 96px; }
+img, svg { display: block; max-width: 100%; }
+img { height: auto; }
+a { color: inherit; }
+h1, h2, h3, h4 { margin: 0; font-family: var(--font-head); line-height: 1.2; font-weight: 600; letter-spacing: -.01em; }
+h1 { font-size: clamp(1.9rem, 1.35rem + 2.6vw, 3.1rem); line-height: 1.12; }
+h2 { font-size: clamp(1.45rem, 1.15rem + 1.3vw, 2.05rem); }
+h3 { font-size: 1.12rem; }
+p { margin: 0 0 var(--s4); }
+h1 + .lead, h1 + p { margin-top: var(--s4); }
+ul, ol { margin: 0; padding: 0; }
+button { font: inherit; color: inherit; cursor: pointer; }
+input, select, textarea { font: inherit; color: inherit; }
+small { font-size: .875rem; }
+::selection { background: var(--blue); color: var(--white); }
+:focus-visible { outline: 2px solid var(--sky); outline-offset: 3px; border-radius: 6px; }
+
+/* ---------- layout ---------- */
+.container { width: 100%; max-width: 1160px; margin-inline: auto; padding-inline: var(--gutter); }
+.container.narrow { max-width: 820px; }
+.section { padding-block: var(--section); }
+.section.tight { padding-block: clamp(32px, 5vw, 56px); }
+.section.band { background: linear-gradient(180deg, var(--bg-2), var(--bg)); border-block: 1px solid var(--line); }
+.stack > * + * { margin-top: var(--s4); }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.skip { position: absolute; left: -999px; top: 8px; z-index: 100; background: var(--white); color: var(--bg); padding: 10px 14px; border-radius: 8px; font-weight: 600; }
+.skip:focus { left: 8px; }
+.muted { color: var(--muted); }
+.lead { font-size: 1.06rem; color: var(--muted); max-width: 60ch; }
+
+.section-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: var(--s3) var(--s5); margin-bottom: var(--s6); }
+.section-head > div { max-width: 62ch; }
+.section-head p { margin: var(--s2) 0 0; color: var(--muted); }
+.eyebrow { display: inline-flex; align-items: center; gap: var(--s2); margin: 0 0 var(--s3); font-size: .75rem; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--sky); }
+.eyebrow::before { content: ""; width: 22px; height: 1px; background: var(--sky); }
+
+/* ---------- botões ---------- */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: var(--s2);
+  min-height: 48px; padding: 12px 24px; border: 1px solid transparent; border-radius: 12px;
+  font-weight: 600; font-size: .95rem; line-height: 1.2; text-align: center; text-decoration: none;
+  transition: background .18s, border-color .18s, box-shadow .18s, transform .18s;
+}
+.btn svg { width: 18px; height: 18px; flex: none; }
+.btn:hover { transform: translateY(-1px); }
+.btn-primary { background: var(--blue); color: var(--white); box-shadow: 0 6px 22px rgba(22, 117, 185, .35); }
+.btn-primary:hover { background: var(--blue-hover); }
+.btn-outline { background: rgba(105, 185, 237, .06); border-color: var(--line-2); color: var(--white); }
+.btn-outline:hover { background: rgba(105, 185, 237, .14); border-color: var(--sky); }
+.btn-wa { background: var(--success); color: var(--white); }
+.btn-wa:hover { background: var(--success-hover); }
+.btn-block { width: 100%; }
+.btn-sm { min-height: 40px; padding: 8px 16px; font-size: .88rem; }
+.btn[disabled] { opacity: .55; cursor: not-allowed; }
+.link-btn { background: none; border: 0; padding: 6px 0; color: var(--sky); text-decoration: underline; font-size: .9rem; }
+.btn-row { display: flex; flex-wrap: wrap; gap: var(--s3); }
+
+/* ---------- formulários ---------- */
+.field { display: flex; flex-direction: column; gap: var(--s2); margin-bottom: var(--s4); }
+.field label, .field legend { font-size: .875rem; font-weight: 600; padding: 0; }
+.field input, .field select, .field textarea, .input-text {
+  width: 100%; min-height: 48px; padding: 10px 14px;
+  background: var(--surface-2); color: var(--white);
+  border: 1px solid var(--line-2); border-radius: 12px;
+}
+.field select option { background: var(--surface-2); color: var(--white); }
+.field textarea { resize: vertical; }
+input::placeholder, textarea::placeholder { color: var(--faint); opacity: 1; }
+fieldset { border: 0; padding: 0; margin: 0; min-width: 0; }
+.input-text { max-width: 280px; }
+
+/* ---------- movimento reduzido ---------- */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
+}
+
+@media (max-width: 560px) {
+  .btn-row > .btn { flex: 1 1 100%; }
+}

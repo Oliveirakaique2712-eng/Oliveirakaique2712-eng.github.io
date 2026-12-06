@@ -1,0 +1,46 @@
+/* RK ACCESSORY, GRUPO VIP e MÉTODO RK — páginas de apresentação e conversão de interessados. */
+
+.landing-hero { position: relative; overflow: hidden; padding-block: var(--s9) var(--s8); text-align: left; border-bottom: 1px solid var(--line); background: radial-gradient(760px 380px at 80% -20%, rgba(22, 117, 185, .45), transparent 70%), radial-gradient(500px 260px at 0% 100%, rgba(18, 61, 96, .6), transparent 70%), var(--bg); }
+.landing-hero::before { content: ""; position: absolute; inset: 0; background-image: linear-gradient(var(--line) 1px, transparent 1px), linear-gradient(90deg, var(--line) 1px, transparent 1px); background-size: 64px 64px; opacity: .18; mask-image: radial-gradient(70% 90% at 70% 0%, #000, transparent); -webkit-mask-image: radial-gradient(70% 90% at 70% 0%, #000, transparent); pointer-events: none; }
+.landing-hero .container { position: relative; }
+.landing-hero h1 { max-width: 18ch; margin-bottom: var(--s4); }
+.landing-hero .lead { margin-bottom: var(--s6); }
+.pill { display: inline-flex; align-items: center; gap: var(--s2); margin-bottom: var(--s4); padding: 6px 14px; border: 1px solid var(--line-2); border-radius: 999px; background: rgba(22, 117, 185, .14); font-size: .74rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--sky); }
+
+.panel-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: var(--s5); }
+.panel { padding: var(--s6); border: 1px solid var(--line); border-radius: var(--radius); background: linear-gradient(180deg, rgba(16, 29, 43, .8), rgba(8, 11, 16, .85)); }
+.panel h3 { margin-bottom: var(--s3); }
+.panel p { margin: 0; color: var(--muted); font-size: .95rem; }
+.panel .ico { display: grid; place-items: center; width: 44px; height: 44px; margin-bottom: var(--s4); border-radius: 12px; background: rgba(22, 117, 185, .2); border: 1px solid var(--line-2); color: var(--sky); }
+.panel .ico svg { width: 22px; height: 22px; }
+.panel.feature-lg { padding: var(--s7); }
+.panel.feature-lg h2 { margin-bottom: var(--s4); }
+.panel.feature-lg p { font-size: 1.02rem; max-width: 62ch; }
+
+.num-steps { list-style: none; counter-reset: n; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: var(--s5); }
+.num-steps li { counter-increment: n; position: relative; padding: var(--s6) var(--s5) var(--s5); border: 1px solid var(--line); border-radius: var(--radius); background: rgba(16, 29, 43, .5); }
+.num-steps li::before { content: "0" counter(n); display: block; margin-bottom: var(--s3); font-family: var(--font-head); font-size: 1.6rem; font-weight: 600; color: var(--sky); }
+.num-steps h3 { margin-bottom: var(--s2); }
+.num-steps p { margin: 0; font-size: .92rem; color: var(--muted); }
+
+.quote-card { padding: var(--s5); border: 1px solid var(--line); border-radius: var(--radius); background: rgba(16, 29, 43, .55); }
+.quote-card p { margin-bottom: var(--s3); }
+.quote-card cite { font-style: normal; font-size: .85rem; color: var(--muted); }
+
+.also { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: var(--s4); }
+.also a { display: flex; flex-direction: column; gap: var(--s1); padding: var(--s5); border: 1px solid var(--line); border-radius: var(--radius); background: rgba(16, 29, 43, .45); text-decoration: none; transition: border-color .2s; }
+.also a:hover { border-color: var(--sky); }
+.also strong { font-family: var(--font-head); }
+.also span { font-size: .88rem; color: var(--muted); }
+
+@media (max-width: 700px) {
+  .landing-hero { padding-block: var(--s8) var(--s7); }
+  .panel, .panel.feature-lg { padding: var(--s5); }
+}
+
+.soon-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: var(--s4); }
+.soon-grid .soon { padding: var(--s4) var(--s5); }
+.soon-grid .soon h3 { margin: 0; font-size: 1rem; }
+@media (max-width: 560px) { .soon-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .soon-grid .soon { padding: var(--s4); } }
+.soon h3 { overflow-wrap: anywhere; }
+@media (max-width: 340px) { .soon-grid { grid-template-columns: minmax(0, 1fr); } }

@@ -1,0 +1,56 @@
+{
+  "id": "rk-country",
+  "nome": "RK Country",
+  "tema": "country",
+  "cnpj": "67.069.329/0001-80",
+  "tagline": "Moda country",
+  "cartKey": "rk_cart_country_v1",
+  "atendente": "principal",
+  "atacado": {
+    "inclusivo": false
+  },
+  "descricao": "Botina country em couro legítimo e Cinto Muladeiro, com pedido finalizado pelo WhatsApp.",
+  "categorias": [
+    {
+      "id": "botinas",
+      "nome": "Botinas",
+      "atacadoMin": 15,
+      "unidade": "pares",
+      "intro": "Botina country em couro legítimo, na cor marrom."
+    },
+    {
+      "id": "cintos",
+      "nome": "Cintos",
+      "atacadoMin": 100,
+      "unidade": "peças",
+      "intro": "Cinto Muladeiro, com fivela trabalhada e ilhós."
+    }
+  ],
+  "hero": {
+    "eyebrow": "RK Country · Moda country",
+    "titulo": "Botinas e cintos com o estilo country que você procura.",
+    "texto": "Botina em couro legítimo e Cinto Muladeiro. Escolha o modelo, monte o pedido no carrinho e finalize pelo WhatsApp."
+  },
+  "faq": [
+    {
+      "q": "Como faço um pedido?",
+      "a": "Escolha o produto, informe cor e numeração ou tamanho, adicione ao carrinho, revise o resumo e abra o WhatsApp com a mensagem do pedido pronta."
+    },
+    {
+      "q": "De que material são os produtos?",
+      "a": "A botina é em couro legítimo e o Cinto Muladeiro é em couro sintético. O material de cada produto está informado na página dele."
+    },
+    {
+      "q": "Vocês vendem no atacado?",
+      "a": "Sim. O carrinho aplica o preço de atacado quando a quantidade da categoria passa do mínimo informado no site, e o atendente confirma na conversa."
+    },
+    {
+      "q": "Como informo a numeração da botina?",
+      "a": "Você pode informar a numeração ao montar o pedido. O atendente confirma a disponibilidade pelo WhatsApp."
+    },
+    {
+      "q": "Como funcionam frete, entrega e pagamento?",
+      "a": "Esses detalhes são combinados com o atendente pelo WhatsApp antes de fechar o pedido."
+    }
+  ]
+}

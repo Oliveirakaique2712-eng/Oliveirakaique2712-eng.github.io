@@ -1,0 +1,71 @@
+{
+  "id": "rk-drop",
+  "nome": "RK Drop",
+  "tema": "drop",
+  "cnpj": null,
+  "tagline": "Atacado e dropshipping",
+  "cartKey": "rk_cart_drop_v1",
+  "atendente": "principal",
+  "atacado": {
+    "inclusivo": false
+  },
+  "descricao": "Fornecimento e atacado de cintos, bolsas, moletons e calças de moletom, com pedido finalizado pelo WhatsApp.",
+  "categorias": [
+    {
+      "id": "cintos",
+      "nome": "Cintos",
+      "atacadoMin": 100,
+      "unidade": "peças",
+      "intro": "Cinto social dupla-face e cinto feminino fino."
+    },
+    {
+      "id": "bolsas",
+      "nome": "Bolsas",
+      "atacadoMin": 20,
+      "unidade": "peças",
+      "intro": "Bolsa feminina regulável, em quatro cores."
+    },
+    {
+      "id": "moletons",
+      "nome": "Moletons",
+      "atacadoMin": 15,
+      "unidade": "peças",
+      "intro": "Moletom canguru, moletom careca e calça de moletom, em cinco cores."
+    }
+  ],
+  "hero": {
+    "eyebrow": "RK Drop · Atacado e dropshipping",
+    "titulo": "Fornecimento e atacado de cintos, bolsas e moletons.",
+    "texto": "Veja os preços de atacado e de varejo, monte o pedido no carrinho e finalize pelo WhatsApp direto com a equipe."
+  },
+  "dropshipping": {
+    "titulo": "Dropshipping",
+    "texto": null
+  },
+  "faq": [
+    {
+      "q": "Como faço um pedido de atacado?",
+      "a": "Escolha os produtos, selecione cor e tamanho, adicione ao carrinho, revise o resumo e abra o WhatsApp com a mensagem do pedido pronta."
+    },
+    {
+      "q": "O preço de atacado é aplicado automaticamente?",
+      "a": "O carrinho aplica o preço de atacado quando a quantidade da categoria passa do mínimo informado no site. O atendente confirma os valores na conversa."
+    },
+    {
+      "q": "Vocês vendem no varejo?",
+      "a": "Sim. O preço de varejo aparece em cada produto, ao lado do preço de atacado."
+    },
+    {
+      "q": "Vocês trabalham com dropshipping?",
+      "a": "As informações sobre dropshipping estão em preparação. Fale com a equipe pelo WhatsApp para saber como funciona."
+    },
+    {
+      "q": "Como funcionam frete, entrega e pagamento?",
+      "a": "Esses detalhes são combinados com o atendente pelo WhatsApp antes de fechar o pedido."
+    },
+    {
+      "q": "Vocês fazem moletom estampado?",
+      "a": "Sim. Você envia a estampa pelo WhatsApp e nós fazemos. Valores e prazos são informados pelo atendente."
+    }
+  ]
+}

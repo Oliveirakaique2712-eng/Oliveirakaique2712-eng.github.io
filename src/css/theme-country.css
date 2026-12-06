@@ -1,0 +1,51 @@
+/* RK COUNTRY — loja country. Mesmo azul/preto do RK Group, com o universo country:
+   títulos serifados, costura tracejada, estrelas e fotografia em destaque. */
+
+.theme-country { --font-head: 'Playfair Display', Georgia, 'Times New Roman', serif; }
+.theme-country h1, .theme-country h2 { font-weight: 700; letter-spacing: 0; }
+.theme-country h1 { font-size: clamp(2rem, 1.4rem + 3vw, 3.2rem); line-height: 1.1; }
+
+.stitch { border: 1.5px dashed rgba(105, 185, 237, .45); border-radius: var(--radius); }
+.star-divider { display: flex; align-items: center; gap: var(--s4); margin-block: 0; color: var(--sky); }
+.star-divider::before, .star-divider::after { content: ""; flex: 1; height: 1px; background: repeating-linear-gradient(90deg, var(--line-2) 0 8px, transparent 8px 14px); }
+.star-divider svg { width: 18px; height: 18px; }
+
+.country-hero { position: relative; overflow: hidden; padding-block: var(--s8) var(--s7); border-bottom: 1px solid var(--line); background: radial-gradient(760px 420px at 12% -10%, rgba(22, 117, 185, .3), transparent 70%), linear-gradient(180deg, #050914, var(--bg-2)); }
+.country-hero .container { display: grid; grid-template-columns: 1.05fr .95fr; gap: var(--s7); align-items: center; }
+.country-hero .btn-row { margin-top: var(--s5); }
+.facts { display: flex; flex-wrap: wrap; gap: var(--s2) var(--s5); margin-top: var(--s6); padding-top: var(--s4); border-top: 1px dashed var(--line-2); list-style: none; font-size: .88rem; color: var(--muted); }
+.facts li::before { content: "★ "; color: var(--sky); font-size: .8em; }
+
+.hero-frame { position: relative; padding: var(--s3); border: 1.5px dashed rgba(105, 185, 237, .5); border-radius: 22px; background: rgba(16, 29, 43, .5); }
+.hero-frame .frame-img { overflow: hidden; border-radius: 14px; aspect-ratio: 4 / 5; background: var(--surface-2); }
+.hero-frame img.main { width: 100%; height: 100%; object-fit: cover; }
+.seal { position: absolute; right: -10px; bottom: -14px; width: 92px; height: 92px; border-radius: 50%; overflow: hidden; border: 2px solid var(--line-2); box-shadow: var(--shadow); background: #000; }
+.seal img { width: 100%; height: 100%; object-fit: cover; }
+
+.feature { display: grid; grid-template-columns: 1fr 1fr; overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius); background: linear-gradient(180deg, rgba(16, 29, 43, .85), rgba(8, 11, 16, .9)); transition: border-color .2s, box-shadow .2s; }
+.feature:hover { border-color: var(--line-2); box-shadow: var(--glow); }
+.feature + .feature { margin-top: var(--s5); }
+.feature:nth-child(even) .feature-media { order: 2; }
+.feature-media { position: relative; aspect-ratio: 4 / 5; background: var(--surface-2); }
+.feature-media img { width: 100%; height: 100%; object-fit: cover; }
+.feature-body { display: flex; flex-direction: column; justify-content: center; gap: var(--s3); padding: var(--s6); }
+.feature-body h3 { font-family: var(--font-head); font-size: clamp(1.4rem, 1.1rem + 1.2vw, 1.9rem); }
+.feature-body p { margin: 0; color: var(--muted); }
+.tag-row { display: flex; flex-wrap: wrap; gap: var(--s2); }
+.tag { padding: 3px 12px; border: 1px solid var(--line-2); border-radius: 999px; font-size: .74rem; font-weight: 600; color: var(--sky); background: rgba(105, 185, 237, .08); }
+.feature .price { font-size: 1.6rem; }
+
+.soon-tile { display: flex; flex-direction: column; justify-content: center; align-items: center; min-height: 220px; text-align: center; gap: var(--s2); padding: var(--s6); }
+
+@media (max-width: 900px) {
+  .country-hero { padding-block: var(--s7) var(--s6); }
+  .country-hero .container { grid-template-columns: 1fr; gap: var(--s6); }
+  .hero-frame { max-width: 420px; margin-inline: auto; }
+  .feature { grid-template-columns: 1fr; }
+  .feature:nth-child(even) .feature-media { order: 0; }
+  .feature-media { aspect-ratio: 4 / 3; }
+  .feature-body { padding: var(--s5); }
+}
+
+.feature-body h3 a { text-decoration: none; }
+.gap-top { margin-top: var(--s6); }

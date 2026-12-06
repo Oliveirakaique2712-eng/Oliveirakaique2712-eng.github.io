@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /carrinho.html
+Disallow: /rk-drop/carrinho.html
+Disallow: /rk-country/carrinho.html

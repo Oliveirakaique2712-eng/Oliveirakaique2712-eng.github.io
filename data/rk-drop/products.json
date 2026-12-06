@@ -1,0 +1,249 @@
+[
+  {
+    "id": "cinto-dupla-face",
+    "nome": "Cinto Social Dupla-Face 2 em 1",
+    "categoria": "cintos",
+    "ativo": true,
+    "destaque": true,
+    "maisVendido": false,
+    "novidade": false,
+    "precoVarejo": 5.3,
+    "precoAtacado": 4.9,
+    "precoPromocional": null,
+    "cores": [
+      "Preto/Marrom"
+    ],
+    "pedeTamanho": true,
+    "rotuloTamanho": "Tamanho",
+    "material": null,
+    "descricaoCurta": "Usa-se dos dois lados: preto de um lado e marrom do outro.",
+    "descricao": [
+      "Cinto social dupla-face, que pode ser usado dos dois lados: preto de um lado e marrom do outro. Basta virar a tira para trocar o visual com um único cinto.",
+      "Informe o tamanho desejado ao montar o pedido. O atendente confirma a disponibilidade pelo WhatsApp."
+    ],
+    "caracteristicas": [
+      "Dois lados: preto e marrom",
+      "Modelo social",
+      "Fivela metálica"
+    ],
+    "imagens": [
+      {
+        "arquivo": "cinto-dupla-face",
+        "larguras": [
+          480,
+          800
+        ],
+        "alt": "Cinto social dupla-face enrolado, preto por fora e marrom por dentro, com fivela metálica"
+      }
+    ],
+    "combinaCom": [
+      "moletom-careca"
+    ]
+  },
+  {
+    "id": "cinto-feminino",
+    "nome": "Cinto Feminino Fino",
+    "categoria": "cintos",
+    "ativo": true,
+    "destaque": true,
+    "maisVendido": false,
+    "novidade": false,
+    "precoVarejo": 3.0,
+    "precoAtacado": 2.7,
+    "precoPromocional": null,
+    "cores": [
+      "Preto",
+      "Café",
+      "Caramelo",
+      "Branco"
+    ],
+    "pedeTamanho": true,
+    "rotuloTamanho": "Tamanho",
+    "material": null,
+    "descricaoCurta": "Modelo fino feminino em quatro cores.",
+    "descricao": [
+      "Cinto feminino de modelo fino, disponível nas cores preto, café, caramelo e branco.",
+      "Informe o tamanho desejado ao montar o pedido. O atendente confirma a disponibilidade pelo WhatsApp."
+    ],
+    "caracteristicas": [
+      "Público: feminino",
+      "Modelo fino",
+      "Cores: preto, café, caramelo e branco"
+    ],
+    "imagens": [
+      {
+        "arquivo": "cinto-feminino",
+        "larguras": [
+          480,
+          800
+        ],
+        "alt": "Cinto feminino fino na cor caramelo, enrolado",
+        "nota": "Foto: cor caramelo"
+      }
+    ],
+    "combinaCom": [
+      "bolsa-feminina-regulavel"
+    ]
+  },
+  {
+    "id": "bolsa-feminina-regulavel",
+    "nome": "Bolsa Feminina Regulável",
+    "categoria": "bolsas",
+    "ativo": true,
+    "destaque": true,
+    "maisVendido": false,
+    "novidade": false,
+    "precoVarejo": 15.99,
+    "precoAtacado": 13.99,
+    "precoPromocional": null,
+    "cores": [
+      "Preto",
+      "Café",
+      "Caramelo",
+      "Branco"
+    ],
+    "pedeTamanho": false,
+    "rotuloTamanho": "",
+    "material": null,
+    "descricaoCurta": "Bolsa feminina regulável em quatro cores.",
+    "descricao": [
+      "Bolsa feminina regulável, disponível nas cores preto, café, caramelo e branco.",
+      "Escolha a cor ao montar o pedido. O atendente confirma a disponibilidade pelo WhatsApp."
+    ],
+    "caracteristicas": [
+      "Público: feminino",
+      "Modelo regulável",
+      "Cores: preto, café, caramelo e branco"
+    ],
+    "imagens": [],
+    "combinaCom": [
+      "cinto-feminino"
+    ]
+  },
+  {
+    "id": "moletom-canguru",
+    "nome": "Moletom Canguru",
+    "categoria": "moletons",
+    "ativo": true,
+    "destaque": true,
+    "maisVendido": false,
+    "novidade": false,
+    "precoVarejo": 35.9,
+    "precoAtacado": 33.9,
+    "precoPromocional": null,
+    "cores": [
+      "Preto",
+      "Branco",
+      "Cinza",
+      "Azul Marinho",
+      "Bege"
+    ],
+    "pedeTamanho": true,
+    "rotuloTamanho": "Tamanho",
+    "material": null,
+    "descricaoCurta": "Moletom com touca e bolso canguru.",
+    "descricao": [
+      "Moletom canguru, com touca e bolso frontal. Disponível nas cores preto, branco, cinza, azul marinho e bege.",
+      "Informe o tamanho desejado ao montar o pedido. O atendente confirma a disponibilidade pelo WhatsApp."
+    ],
+    "caracteristicas": [
+      "Com touca",
+      "Bolso canguru",
+      "Cores: preto, branco, cinza, azul marinho e bege"
+    ],
+    "imagens": [
+      {
+        "arquivo": "moletom-canguru",
+        "larguras": [
+          400
+        ],
+        "alt": "Moletom canguru preto com touca e bolso frontal",
+        "nota": "Foto: cor preta"
+      }
+    ],
+    "combinaCom": [
+      "calca-moletom"
+    ]
+  },
+  {
+    "id": "moletom-careca",
+    "nome": "Moletom Careca",
+    "categoria": "moletons",
+    "ativo": true,
+    "destaque": false,
+    "maisVendido": false,
+    "novidade": false,
+    "precoVarejo": 31.99,
+    "precoAtacado": 29.99,
+    "precoPromocional": null,
+    "cores": [
+      "Preto",
+      "Branco",
+      "Cinza",
+      "Azul Marinho",
+      "Bege"
+    ],
+    "pedeTamanho": true,
+    "rotuloTamanho": "Tamanho",
+    "material": null,
+    "descricaoCurta": "Modelo liso, sem touca, com design moderno.",
+    "descricao": [
+      "Moletom careca: modelo liso, sem touca, com design moderno. Disponível nas cores preto, branco, cinza, azul marinho e bege.",
+      "Informe o tamanho desejado ao montar o pedido. O atendente confirma a disponibilidade pelo WhatsApp."
+    ],
+    "caracteristicas": [
+      "Modelo liso",
+      "Sem touca",
+      "Cores: preto, branco, cinza, azul marinho e bege"
+    ],
+    "imagens": [
+      {
+        "arquivo": "moletom-careca",
+        "larguras": [
+          480
+        ],
+        "alt": "Dois moletons modelo careca, um preto e um bege",
+        "nota": "Foto: preto e bege"
+      }
+    ],
+    "combinaCom": [
+      "calca-moletom"
+    ]
+  },
+  {
+    "id": "calca-moletom",
+    "nome": "Calça de Moletom",
+    "categoria": "moletons",
+    "ativo": true,
+    "destaque": false,
+    "maisVendido": false,
+    "novidade": false,
+    "precoVarejo": 29.9,
+    "precoAtacado": 27.9,
+    "precoPromocional": null,
+    "cores": [
+      "Preto",
+      "Branco",
+      "Cinza",
+      "Azul Marinho",
+      "Bege"
+    ],
+    "pedeTamanho": true,
+    "rotuloTamanho": "Tamanho",
+    "material": null,
+    "descricaoCurta": "Calça de moletom em cinco cores.",
+    "descricao": [
+      "Calça de moletom, disponível nas cores preto, branco, cinza, azul marinho e bege.",
+      "Informe o tamanho desejado ao montar o pedido. O atendente confirma a disponibilidade pelo WhatsApp."
+    ],
+    "caracteristicas": [
+      "Calça de moletom",
+      "Cores: preto, branco, cinza, azul marinho e bege"
+    ],
+    "imagens": [],
+    "combinaCom": [
+      "moletom-canguru",
+      "moletom-careca"
+    ]
+  }
+]

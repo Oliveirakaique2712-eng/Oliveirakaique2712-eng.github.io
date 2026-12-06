@@ -1,0 +1,89 @@
+[
+  {
+    "id": "botina-couro",
+    "nome": "Botina Country em Couro Legítimo",
+    "categoria": "botinas",
+    "ativo": true,
+    "destaque": true,
+    "maisVendido": false,
+    "novidade": false,
+    "precoVarejo": 95.9,
+    "precoAtacado": 93.9,
+    "precoPromocional": null,
+    "cores": [
+      "Marrom"
+    ],
+    "pedeTamanho": true,
+    "rotuloTamanho": "Numeração",
+    "material": "Couro legítimo",
+    "descricaoCurta": "Botina marrom em couro legítimo, com bordado no bico e elástico lateral.",
+    "descricao": [
+      "Botina country na cor marrom, feita em couro legítimo. O modelo tem bico quadrado, bordado na frente, elástico nas laterais, costura aparente e solado preto.",
+      "Informe a numeração desejada ao montar o pedido. O atendente confirma a disponibilidade pelo WhatsApp."
+    ],
+    "caracteristicas": [
+      "Material: couro legítimo",
+      "Cor: marrom",
+      "Bico quadrado",
+      "Bordado frontal",
+      "Elástico nas laterais"
+    ],
+    "imagens": [
+      {
+        "arquivo": "botina-couro",
+        "larguras": [
+          480,
+          800
+        ],
+        "alt": "Par de botinas country marrons em couro legítimo, com bordado no bico"
+      }
+    ],
+    "combinaCom": [
+      "cinto-muladeiro"
+    ]
+  },
+  {
+    "id": "cinto-muladeiro",
+    "nome": "Cinto Muladeiro",
+    "categoria": "cintos",
+    "ativo": true,
+    "destaque": true,
+    "maisVendido": false,
+    "novidade": false,
+    "precoVarejo": 17.9,
+    "precoAtacado": 15.9,
+    "precoPromocional": null,
+    "cores": [
+      "Preto",
+      "Café"
+    ],
+    "pedeTamanho": true,
+    "rotuloTamanho": "Tamanho",
+    "material": "Couro sintético",
+    "descricaoCurta": "Fivela trabalhada, ilhós ao longo da tira e couro sintético.",
+    "descricao": [
+      "O Cinto Muladeiro tem fivela trabalhada e ilhós metálicos ao longo de toda a tira. Feito em couro sintético, está disponível nas cores preto e café.",
+      "Informe o tamanho desejado ao montar o pedido. O atendente confirma a disponibilidade pelo WhatsApp."
+    ],
+    "caracteristicas": [
+      "Material: couro sintético",
+      "Fivela trabalhada",
+      "Detalhe em ilhós",
+      "Cores: preto e café"
+    ],
+    "imagens": [
+      {
+        "arquivo": "cinto-muladeiro",
+        "larguras": [
+          480,
+          800
+        ],
+        "alt": "Cinto Muladeiro preto com ilhós e fivela prateada trabalhada",
+        "nota": "Foto: cor preta"
+      }
+    ],
+    "combinaCom": [
+      "botina-couro"
+    ]
+  }
+]

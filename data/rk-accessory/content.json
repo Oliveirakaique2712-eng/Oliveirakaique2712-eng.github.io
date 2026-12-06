@@ -1,0 +1,44 @@
+{
+  "nome": "RK Accessory",
+  "etiqueta": "Mentoria e assessoria",
+  "atendente": "principal",
+  "mensagemWhatsapp": "Olá! Vim pelo site do RK Group e quero conhecer a mentoria da RK Accessory.",
+  "hero": {
+    "titulo": "Mentoria e assessoria RK Accessory",
+    "texto": "Conheça a proposta de mentoria e assessoria da RK Accessory e fale com a nossa equipe.",
+    "cta": "Quero conhecer a mentoria"
+  },
+  "posicionamento": null,
+  "proposta": null,
+  "beneficios": [],
+  "comoFunciona": [
+    {
+      "titulo": "Fale com a equipe",
+      "texto": "Chame a equipe pelo WhatsApp e diga que quer conhecer a mentoria."
+    },
+    {
+      "titulo": "Conheça a proposta",
+      "texto": "Receba as informações da mentoria e tire suas dúvidas na conversa."
+    },
+    {
+      "titulo": "Decida com calma",
+      "texto": "Com as informações em mãos, você decide se quer participar."
+    }
+  ],
+  "depoimentos": [],
+  "faq": [
+    {
+      "q": "Como posso conhecer a mentoria?",
+      "a": "Clique no botão de contato e fale com a equipe pelo WhatsApp. A equipe apresenta a proposta na conversa."
+    },
+    {
+      "q": "Onde vejo os detalhes da mentoria?",
+      "a": "Os detalhes serão publicados nesta página. Enquanto isso, a equipe apresenta tudo pelo WhatsApp."
+    }
+  ],
+  "ctaFinal": {
+    "titulo": "Quer conhecer a mentoria?",
+    "texto": "Fale com a equipe pelo WhatsApp e receba as informações da RK Accessory.",
+    "botao": "Falar com a equipe"
+  }
+}

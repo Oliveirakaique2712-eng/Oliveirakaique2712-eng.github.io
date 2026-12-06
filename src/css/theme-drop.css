@@ -1,0 +1,47 @@
+/* RK DROP — atacado e fornecimento. Experiência B2B: números, condições e tabelas em primeiro plano. */
+
+.drop-hero { position: relative; overflow: hidden; padding-block: var(--s8) var(--s7); border-bottom: 1px solid var(--line); background: radial-gradient(700px 360px at 85% -10%, rgba(22, 117, 185, .32), transparent 70%), linear-gradient(180deg, #060b18, var(--bg)); }
+.drop-hero::before { content: ""; position: absolute; inset: 0; background-image: linear-gradient(var(--line) 1px, transparent 1px), linear-gradient(90deg, var(--line) 1px, transparent 1px); background-size: 56px 56px; opacity: .22; mask-image: linear-gradient(180deg, #000, transparent 85%); -webkit-mask-image: linear-gradient(180deg, #000, transparent 85%); pointer-events: none; }
+.drop-hero .container { position: relative; display: grid; grid-template-columns: 1.1fr .9fr; gap: var(--s7); align-items: center; }
+.drop-hero h1 { margin-bottom: var(--s4); }
+.drop-hero .btn-row { margin-top: var(--s5); }
+
+.spec-panel { padding: var(--s5); border: 1px solid var(--line-2); border-radius: var(--radius); background: rgba(8, 11, 16, .78); box-shadow: var(--glow); }
+.spec-panel h2 { margin-bottom: var(--s1); font-size: 1.05rem; letter-spacing: .02em; }
+.spec-panel > p { margin-bottom: var(--s4); font-size: .85rem; color: var(--muted); }
+.spec-panel ul { list-style: none; }
+.spec-panel li { display: flex; justify-content: space-between; gap: var(--s4); padding: var(--s3) 0; border-top: 1px solid var(--line); font-size: .95rem; }
+.spec-panel li span:last-child { text-align: right; font-weight: 600; font-variant-numeric: tabular-nums; color: var(--sky); }
+
+.kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.kpis > div { padding: var(--s5); background: #0a121d; }
+.kpis strong { display: block; font-family: var(--font-head); font-size: 1.6rem; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.kpis span { font-size: .82rem; color: var(--muted); }
+
+/* card de fornecimento: o preço de atacado é o protagonista */
+.supply-card .card-body { gap: var(--s2); }
+.tier { display: flex; justify-content: space-between; align-items: baseline; gap: var(--s3); padding-top: var(--s3); border-top: 1px solid var(--line); font-size: .85rem; color: var(--muted); }
+.tier strong { font-size: 1.25rem; color: var(--white); font-variant-numeric: tabular-nums; }
+.tier.main { border-top: 0; padding-top: var(--s1); }
+.tier.main strong { color: var(--sky); font-size: 1.4rem; }
+.tier small { display: block; font-size: .74rem; color: var(--faint); }
+.drop-badge { position: absolute; top: var(--s3); left: var(--s3); z-index: 2; padding: 4px 10px; border-radius: 8px; background: rgba(5, 9, 20, .85); border: 1px solid var(--line-2); font-size: .7rem; font-weight: 600; letter-spacing: .06em; color: var(--sky); }
+.card-media { position: relative; }
+
+.dropship { display: grid; grid-template-columns: auto 1fr; gap: var(--s5); align-items: center; }
+.dropship .rk-mark { width: 52px; height: 52px; }
+
+@media (max-width: 900px) {
+  .drop-hero { padding-block: var(--s7) var(--s6); }
+  .drop-hero .container { grid-template-columns: 1fr; gap: var(--s6); }
+}
+@media (max-width: 560px) { .dropship { grid-template-columns: 1fr; } }
+
+.supply-card .tier.main { flex-direction: column; align-items: flex-start; gap: 2px; }
+.supply-card .tier.main strong { white-space: nowrap; }
+.price-box .tier { padding-block: var(--s3); }
+.price-box .tier.main { padding-top: 0; }
+.price-box .tier:last-child { padding-bottom: 0; }
+
+.tier > span { flex: 1; min-width: 0; }
+.tier strong { flex: none; white-space: nowrap; }
